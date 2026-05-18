@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Guide | Блог</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo" onclick="location.href='index.html'">
+                <span class="logo-icon"></span>
+                <div>LOCAL GUIDE <small>неизведанная Россия</small></div>
+            </div>
+            <div class="mobile-menu-btn">☰</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="tours.html">Туры</a></li>
+                    <li><a href="blog.html" class="active">Блог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container"><h1>Блог о путешествиях</h1><p>Советы, лайфхаки и вдохновение для ваших приключений</p></div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid-full">
+                <!-- Статья 1 -->
+                <div class="blog-post-full">
+                    <div class="blog-image" style="background-image: url('images/ткб.jpeg');"></div>
+                    <h2>Как подготовиться к экспедиции на Камчатку</h2>
+                    <div class="blog-meta">15 марта 2026 · 2 345 просмотров</div>
+                    <p>Снаряжение, физическая подготовка, советы гида — всё, что нужно знать перед поездкой в край вулканов и медведей.</p>
+                    <button class="read-more" data-modal="modal-article1">Читать полностью →</button>
+                </div>
+                <!-- Статья 2 -->
+                <div class="blog-post-full">
+                    <div class="blog-image" style="background-image: url('images/урал.webp');"></div>
+                    <h2>Топ-5 труднодоступных мест Урала</h2>
+                    <div class="blog-meta">2 марта 2021 · 1 890 просмотров</div>
+                    <p>Заброшенные рудники, горные озёра и места, куда не доходят туристические тропы.</p>
+                    <button class="read-more" data-modal="modal-article2">Читать полностью →</button>
+                </div>
+                <!-- Статья 3 -->
+                <div class="blog-post-full">
+                    <div class="blog-image" style="background-image: url('images/снаряжение.avif');"></div>
+                    <h2>Снаряжение для похода: полный чек-лист</h2>
+                    <div class="blog-meta">20 февраля 2023 · 3 210 просмотров</div>
+                    <p>Что взять, а что оставить дома — подробный список от опытных путешественников.</p>
+                    <button class="read-more" data-modal="modal-article3">Читать полностью →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ СТАТЬИ 1 -->
+    <div id="modal-article1" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/камчатка.png');"></div>
+            <div class="modal-body">
+                <h2>Как подготовиться к экспедиции на Камчатку</h2>
+                <div class="modal-meta">15 марта 2024 · 2 345 просмотров · 15 мин чтения</div>
+                <div class="modal-description">
+                    <p>Камчатка — это край, где природа показывает свою первозданную мощь. Вулканы, гейзеры, медведи и Тихий океан делают это место одним из самых уникальных на планете. Но поездка сюда требует серьёзной подготовки.</p>
+                    
+                    <h4> Что взять с собой:</h4>
+                    <ul>
+                        <li><strong>Термобельё</strong> — даже летом на Камчатке прохладно</li>
+                        <li><strong>Непромокаемая куртка и штаны</strong> — дожди здесь частые гости</li>
+                        <li><strong>Треккинговые ботинки</strong> — надёжная обувь с высоким берцем</li>
+                        <li><strong>Рюкзак 60-80 литров</strong> — для многодневных переходов</li>
+                        <li><strong>Спальник и коврик</strong> — ночёвки в палатках</li>
+                        <li><strong>Солнцезащитный крем и очки</strong> — на высоте солнце очень активное</li>
+                        <li><strong>Аптечка</strong> — с пластырями, бинтами и средствами от ушибов</li>
+                    </ul>
+
+                    <h4> Физическая подготовка:</h4>
+                    <p>Восхождения на вулканы требуют хорошей физической формы. Рекомендуется за 2-3 месяца до поездки начать тренировки: бег, приседания, подъёмы по лестнице с рюкзаком.</p>
+
+                    <h4> Советы от гида:</h4>
+                    <ul>
+                        <li>Всегда слушайте инструктора — безопасность превыше всего</li>
+                        <li>Не приближайтесь к медведям даже ради фото</li>
+                        <li>Пейте больше воды — на высоте организм обезвоживается быстрее</li>
+                        <li>Берите с собой перекус: орехи, сухофрукты, шоколад</li>
+                    </ul>
+
+                    <h4> Логистика:</h4>
+                    <p>Лучшее время для посещения Камчатки — июль-сентябрь. Билеты стоит покупать за 3-4 месяца. Обязательно оформите страховку, покрывающую активные виды туризма.</p>
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn btn-primary modal-close-btn">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ СТАТЬИ 2 -->
+    <div id="modal-article2" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/трудност.webp');"></div>
+            <div class="modal-body">
+                <h2>Топ-5 труднодоступных мест Урала</h2>
+                <div class="modal-meta">2 марта 2024 · 1 890 просмотров · 10 мин чтения</div>
+                <div class="modal-description">
+                    <p>Урал — это не только промышленность, но и удивительная природа. Мы собрали 5 мест, куда не доходят массовые туристические тропы.</p>
+                    
+                    <h4>1. Плато Маньпупунёр</h4>
+                    <p>Одно из семи чудес России. Каменные столбы высотой до 42 метров расположены в отдалении от цивилизации. Добраться можно только на вертолёте или после многодневного треккинга.</p>
+                    
+                    <h4>2. Озеро Таватуй</h4>
+                    <p>Жемчужина Среднего Урала. Чтобы найти уединённое место, нужно отойти от популярных баз отдыха. Лучшие виды открываются с северного берега.</p>
+                    
+                    <h4>3. Перевал Дятлова</h4>
+                    <p>Место с трагической историей, ставшее легендарным. Расположено на севере Свердловской области. Дорога сюда занимает несколько часов на внедорожнике.</p>
+                    
+                    <h4>4. Кунгурская ледяная пещера</h4>
+                    <p>Одна из крупнейших в мире. Туристы посещают только оборудованную часть, но для исследователей открыты неизведанные гроты.</p>
+                    
+                    <h4>5. Гора Иремель</h4>
+                    <p>Священное место у башкир. Подъём занимает около 8 часов, но виды с вершины стоят усилий.</p>
+                    
+                    <h4> Карты и координаты:</h4>
+                    <p>Для посещения этих мест рекомендуется использовать карты 2ГИС и Maps.me с предварительно скачанными треками. Связи во многих точках нет, поэтому GPS — ваш главный помощник.</p>
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn btn-primary modal-close-btn">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ СТАТЬИ 3 -->
+    <div id="modal-article3" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/горы.webp');"></div>
+            <div class="modal-body">
+                <h2>Снаряжение для похода: полный чек-лист</h2>
+                <div class="modal-meta">20 февраля 2025 · 3 210 просмотров · 12 мин чтения</div>
+                <div class="modal-description">
+                    <p>Собрали для вас подробный список снаряжения для летнего похода в горы или лес. Берите с собой только необходимое — лишний вес в рюкзаке ни к чему.</p>
+                    
+                    <h4> ОДЕЖДА:</h4>
+                    <ul>
+                        <li>Термобельё (верх и низ)</li>
+                        <li>Флисовая кофта (толщина 200)</li>
+                        <li>Ветровка/мембранная куртка</li>
+                        <li>Треккинговые штаны (лучше с отстегивающимися штанинами)</li>
+                        <li>Запасные носки (3-4 пары, обязательно шерстяные)</li>
+                        <li>Головной убор (кепка и тёплая шапка)</li>
+                        <li>Перчатки (даже летом могут пригодиться)</li>
+                    </ul>
+
+                    <h4> ОБУВЬ:</h4>
+                    <ul>
+                        <li>Высокие треккинговые ботинки</li>
+                        <li>Кроссовки/сандалии для лагеря</li>
+                        <li>Резиновые сапоги (для заболоченной местности)</li>
+                    </ul>
+
+                    <h4> СНАРЯЖЕНИЕ:</h4>
+                    <ul>
+                        <li>Рюкзак (60-80 литров для многодневных походов)</li>
+                        <li>Спальник (температурный режим — до 0 градусов)</li>
+                        <li>Коврик (пенка или надувной)</li>
+                        <li>Палатка (на 1-2 человека, обязательно с тентом)</li>
+                        <li>Котелок и горелка + газовый баллон</li>
+                        <li>Фонарик налобный + запасные батарейки</li>
+                        <li>Мультитул или нож</li>
+                        <li>Треккинговые палки (снимают нагрузку с коленей)</li>
+                    </ul>
+
+                    <h4> ГИГИЕНА И АПТЕЧКА:</h4>
+                    <ul>
+                        <li>Средство от комаров и клещей</li>
+                        <li>Солнцезащитный крем (SPF 50)</li>
+                        <li>Влажные салфетки, зубная щётка, паста</li>
+                        <li>Пластыри разных размеров, бинт</li>
+                        <li>Обезболивающее, антигистаминное</li>
+                        <li>Средства от расстройства желудка</li>
+                    </ul>
+
+                    <h4> ЕДА (на 1 день):</h4>
+                    <ul>
+                        <li>Сухие завтраки/каши быстрого приготовления</li>
+                        <li>Перекус: орехи, сухофрукты, шоколад, печенье</li>
+                        <li>Супы/каши в пакетах для ужина</li>
+                        <li>Чай, кофе, сухое молоко, сахар</li>
+                        <li>Соль, специи, растительное масло</li>
+                    </ul>
+
+                    <p>Вес рюкзака не должен превышать 25-30% от вашего веса. Для начала лучше взять групповую аптечку и часть снаряжения разделить с напарником.</p>
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn btn-primary modal-close-btn">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col"><div class="footer-logo"> LOCAL GUIDE</div><p>Экспедиции по труднодоступным уголкам России.</p><div class="social-links"><a href="#"><i class="fab fa-telegram"></i></a><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+                <div class="footer-col"><h4>Контакты</h4><p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p><p><i class="fas fa-envelope"></i> info@localguide.ru</p></div>
+                <div class="footer-col"><h4>Меню</h4><p><a href="index.html">Главная</a></p><p><a href="tours.html">Туры</a></p><p><a href="blog.html">Блог</a></p><p><a href="contacts.html">Контакты</a></p></div>
+            </div>
+            <div class="footer-bottom"><p> 2026 Local Guide — туры по неизведанной России</p></div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script>
+        // Модальные окна
+        const modals = document.querySelectorAll('.modal');
+        const modalTriggers = document.querySelectorAll('[data-modal]');
+        
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        modalTriggers.forEach(trigger => {
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                const modalId = trigger.getAttribute('data-modal');
+                openModal(modalId);
+            });
+        });
+        
+        modals.forEach(modal => {
+            const closeBtn = modal.querySelector('.modal-close');
+            const closeBtn2 = modal.querySelector('.modal-close-btn');
+            closeBtn.addEventListener('click', () => closeModal(modal));
+            if (closeBtn2) closeBtn2.addEventListener('click', () => closeModal(modal));
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal(modal);
+            });
+        });
+
+        // Мобильное меню
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('show');
+            });
+        }
+    </script>
+</body>
+</html>

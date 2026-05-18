@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Guide | Неизведанная Россия</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo" onclick="location.href='index.html'">
+                <span class="logo-icon"></span>
+                <div>LOCAL GUIDE <small>неизведанная Россия</small></div>
+            </div>
+            <div class="mobile-menu-btn">☰</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="tours.html">Туры</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge"> Local Guide — ваш проводник по России</div>
+            <h1>Туда, где не ступала<br>нога туриста</h1>
+            <p>Алтай, Камчатка, Урал, Карелия, Саяны — экспедиции в самые труднодоступные уголки страны.</p>
+            <div class="hero-buttons">
+                <a href="#tours" class="btn btn-primary">Выбрать тур →</a>
+                <a href="contacts.html" class="btn btn-outline">Связаться с нами</a>
+            </div>
+            <div class="hero-stats">
+                <div><strong>50+</strong> маршрутов</div>
+                <div><strong>8 лет</strong> опыта</div>
+                <div><strong>98%</strong> довольных путешественников</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- НАПРАВЛЕНИЯ (КЛИКАБЕЛЬНЫЕ) -->
+    <section class="directions-section">
+        <div class="container">
+            <div class="section-header">
+
+                <h2 class="section-title">Направления путешествий</h2>
+                <p class="section-desc">Нажмите на направление, чтобы посмотреть туры</p>
+            </div>
+            <div class="directions-grid">
+               
+                <div class="direction-card" data-filter="altai"><i class="fas fa-tree"></i><h4>Алтай</h4><p>Горные озёра, перевалы</p></div>
+                <div class="direction-card" data-filter="kamchatka"><i class="fas fa-water"></i><h4>Камчатка</h4><p>Вулканы, киты, гейзеры</p></div>
+                <div class="direction-card" data-filter="ural"><i class="fas fa-mountain"></i><h4>Урал</h4><p>Маньпупунёр</p></div>
+                <div class="direction-card" data-filter="karelia"><i class="fas fa-snowflake"></i><h4>Карелия</h4><p>Водопады, северное сияние</p></div>
+                <div class="direction-card" data-filter="caucasus"><i class="fas fa-hiking"></i><h4>Кавказ</h4><p>Эльбрус, ущелья</p></div>
+                <div class="direction-card" data-filter="baikal"><i class="fas fa-water"></i><h4>Байкал</h4><p>Лёд, гроты</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВСЕ ТУРЫ (С ФИЛЬТРАЦИЕЙ) -->
+    <section id="tours" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Куда отправимся?</span>
+                <h2 class="section-title">Актуальные экспедиции</h2>
+                <p class="section-desc">Выберите приключение, которое станет главным событием года</p>
+            </div>
+
+            <!-- КНОПКИ ФИЛЬТРАЦИИ -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все туры</button>
+                <button class="filter-btn" data-filter="altai">Алтай</button>
+                <button class="filter-btn" data-filter="kamchatka">Камчатка</button>
+                <button class="filter-btn" data-filter="ural">Урал</button>
+                <button class="filter-btn" data-filter="karelia">Карелия</button>
+                <button class="filter-btn" data-filter="caucasus">Кавказ</button>
+                <button class="filter-btn" data-filter="baikal">Байкал</button>
+            </div>
+
+            <div class="tours-grid" id="toursGrid">
+                <!-- Алтай 1 -->
+                <div class="tour-card" data-direction="altai">
+                    <div class="tour-img" style="background-image: url('images/2.png');">
+                        <div class="tour-badge hot">Хит сезона</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Алтай: Сердце гор</h3>
+                        <div class="tour-meta">8 дней · Средняя</div>
+                        <p>Поход к Чуйскому тракту, ледники, ночлег в гостевых домах.</p>
+                        <div class="tour-price">49 900 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-altai1">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Алтай 2 -->
+                <div class="tour-card" data-direction="altai">
+                    <div class="tour-img" style="background-image: url('images/3.jpg');">
+                        <div class="tour-badge">Популярный</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Алтай: Мультинские озёра</h3>
+                        <div class="tour-meta">6 дней · Средняя</div>
+                        <p>Поход к бирюзовым озёрам, ночлег в палатках, рыбалка.</p>
+                        <div class="tour-price">42 500 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-altai2">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Алтай 3 -->
+                <div class="tour-card" data-direction="altai">
+                    <div class="tour-img" style="background-image: url('images/4.jpg');">
+                        <div class="tour-badge">Семейный</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Алтай: Телецкое озеро</h3>
+                        <div class="tour-meta">5 дней · Лёгкая</div>
+                        <p>Отдых на Телецком озере, пешие прогулки, рыбалка.</p>
+                        <div class="tour-price">35 000 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-altai3">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Камчатка 1 -->
+                <div class="tour-card" data-direction="kamchatka">
+                    <div class="tour-img" style="background-image: url('images/5.jpg');">
+                        <div class="tour-badge hot">Топ</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Камчатка: Долина гейзеров</h3>
+                        <div class="tour-meta">10 дней · Высокая</div>
+                        <p>Вертолётная экскурсия, восхождение на вулкан.</p>
+                        <div class="tour-price">124 500 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-kamchatka1">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Камчатка 2 -->
+                <div class="tour-card" data-direction="kamchatka">
+                    <div class="tour-img" style="background-image: url('images/6.webp');">
+                        <div class="tour-badge">Экстрим</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Камчатка: Ключевская сопка</h3>
+                        <div class="tour-meta">12 дней · Высокая</div>
+                        <p>Восхождение на самый высокий вулкан Евразии.</p>
+                        <div class="tour-price">156 000 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-kamchatka2">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Камчатка 3 -->
+                <div class="tour-card" data-direction="kamchatka">
+                    <div class="tour-img" style="background-image: url('images/7.jpg');">
+                        <div class="tour-badge">Морской</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Камчатка: Бухта Русская</h3>
+                        <div class="tour-meta">8 дней · Средняя</div>
+                        <p>Морская экспедиция, наблюдение за китами.</p>
+                        <div class="tour-price">98 000 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-kamchatka3">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Урал 1 -->
+                <div class="tour-card" data-direction="ural">
+                    <div class="tour-img" style="background-image: url('images/8.jpg');">
+                        <div class="tour-badge">Чудо России</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Урал: плато Маньпупунёр</h3>
+                        <div class="tour-meta">7 дней · Средняя</div>
+                        <p>Треккинг к каменным столбам выветривания.</p>
+                        <div class="tour-price">67 300 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-ural1">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Урал 2 -->
+                <div class="tour-card" data-direction="ural">
+                    <div class="tour-img" style="background-image: url('images/9.jpg');">
+                        <div class="tour-badge">Отдых</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Урал: Озеро Таватуй</h3>
+                        <div class="tour-meta">4 дня · Лёгкая</div>
+                        <p>Отдых на озере, сплавы, рыбалка, баня.</p>
+                        <div class="tour-price">24 000 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-ural2">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Карелия 1 -->
+                <div class="tour-card" data-direction="karelia">
+                    <div class="tour-img" style="background-image: url('images/10.jpg');">
+                        <div class="tour-badge">Активный</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Карелия: Лабиринты тайги</h3>
+                        <div class="tour-meta">6 дней · Лёгкая</div>
+                        <p>Сплав по реке, заброшенные деревни, северное сияние.</p>
+                        <div class="tour-price">39 400 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-karelia1">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Кавказ 1 -->
+                <div class="tour-card" data-direction="caucasus">
+                    <div class="tour-img" style="background-image: url('images/11.jpeg');">
+                        <div class="tour-badge hot">Вершина</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Кавказ: Восхождение на Эльбрус</h3>
+                        <div class="tour-meta">9 дней · Высокая</div>
+                        <p>Восхождение на высочайшую вершину Европы.</p>
+                        <div class="tour-price">89 500 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-caucasus1">Подробнее →</a>
+                    </div>
+                </div>
+
+                <!-- Байкал 1 -->
+                <div class="tour-card" data-direction="baikal">
+                    <div class="tour-img" style="background-image: url('images/12.jpg');">
+                        <div class="tour-badge">❄️ Зимний</div>
+                    </div>
+                    <div class="tour-info">
+                        <h3>Байкал: Лёд и ветер</h3>
+                        <div class="tour-meta">5 дней · Лёгкая</div>
+                        <p>Прогулки по льду, ледяные гроты, горячие источники.</p>
+                        <div class="tour-price">45 500 ₽</div>
+                        <a href="#" class="btn btn-book open-modal" data-modal="modal-baikal1">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Реальные впечатления</span>
+                <h2 class="section-title">Что говорят путешественники</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card"><i class="fas fa-quote-left quote-icon"></i><p>«Алтай превзошёл ожидания! Гид показывал места, которых нет на картах.»</p><div class="review-author"><img src="images/девука.jpg"><div>Екатерина С.<span>Алтай</span></div></div></div>
+                <div class="review-card"><i class="fas fa-quote-left quote-icon"></i><p>«Камчатка — это мощь природы. Медведи, океан, вулканы — незабываемо!»</p><div class="review-author"><img src="images/дмитрий.jpeg"><div>Дмитрий В.<span>Камчатка</span></div></div></div>
+                <div class="review-card"><i class="fas fa-quote-left quote-icon"></i><p>«Карелия покорила суровой красотой. Северное сияние — это магия!»</p><div class="review-author"><img src="images/дев.jpg"><div>Анна М.<span>Карелия</span></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section id="contacts" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Свяжитесь с нами</span>
+                <h2 class="section-title">Контакты</h2>
+            </div>
+            <div class="contacts-wrapper">
+                <div class="contacts-info">
+                    <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Адрес</h3><p>Москва, ул. Путешественников, 67</p></div>
+                    <div class="contact-card"><i class="fas fa-phone"></i><h3>Телефон</h3><p>+7 (495) 123-45-67</p></div>
+                    <div class="contact-card"><i class="fas fa-envelope"></i><h3>Email</h3><p>info@localguide.ru</p></div>
+                    <div class="contact-card"><i class="far fa-clock"></i><h3>Режим работы</h3><p>Пн-Пт: 10:00 - 19:00</p></div>
+                </div>
+                <div class="contacts-form">
+                    <h3>Напишите нам</h3>
+                    <input type="text" placeholder="Ваше имя" class="input-field">
+                    <input type="email" placeholder="Email" class="input-field">
+                    <input type="tel" placeholder="Телефон" class="input-field">
+                    <textarea placeholder="Ваше сообщение" rows="4" class="textarea-field"></textarea>
+                    <button class="btn btn-primary btn-block" onclick="alert('Сообщение отправлено!'); return false;">Отправить сообщение →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col"><div class="footer-logo"> LOCAL GUIDE</div><p>Экспедиции по труднодоступным уголкам России.</p><div class="social-links"><a href="#"><i class="fab fa-telegram"></i></a><a href="#"><i class="fab fa-vk"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div>
+                <div class="footer-col"><h4>Контакты</h4><p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p><p><i class="fas fa-envelope"></i> info@localguide.ru</p></div>
+                <div class="footer-col"><h4>Меню</h4><p><a href="index.html">Главная</a></p><p><a href="tours.html">Туры</a></p><p><a href="blog.html">Блог</a></p><p><a href="contacts.html">Контакты</a></p></div>
+            </div>
+            <div class="footer-bottom"><p> 2026 Local Guide — туры по неизведанной России</p></div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- МОДАЛЬНЫЕ ОКНА -->
+    <div id="modal-altai1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/22.jpeg');"></div>
+            <div class="modal-body">
+                <h2>Алтай: Сердце гор</h2>
+                <div class="modal-meta">8 дней · Средняя сложность · Лето</div>
+                <div class="modal-description">
+                    <p>Поход к Чуйскому тракту, ледники, ночлег в гостевых домах и палатках.</p>
+                    <h4>Программа тура:</h4>
+                    <ul><li>1 день: Встреча, трансфер</li><li>2-4 день: Треккинг по Чуйскому тракту</li><li>5-6 день: Ледники и водопады</li><li>7-8 день: Баня, отъезд</li></ul>
+                    <h4>Что включено:</h4>
+                    <ul><li>Проживание, питание</li><li>Гид, групповое снаряжение</li></ul>
+                </div>
+                <div class="modal-price">49 900 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-altai2" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/23.jpg');"></div>
+            <div class="modal-body">tou
+                <h2>Алтай: Мультинские озёра</h2>
+                <div class="modal-meta">6 дней · Средняя сложность · Лето</div>
+                <div class="modal-description"><p>Поход к бирюзовым озёрам, ночлег в палатках.</p><h4>Программа:</h4><ul><li>Заброска на УАЗике</li><li>Треккинг к озёрам</li><li>Баня</li></ul></div>
+                <div class="modal-price">42 500 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-altai3" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/24.jpeg');"></div>
+            <div class="modal-body">
+                <h2>Алтай: Телецкое озеро</h2>
+                <div class="modal-meta">5 дней · Лёгкая сложность · Лето</div>
+                <div class="modal-description"><p>Отдых на Телецком озере, пешие прогулки, рыбалка.</p></div>
+                <div class="modal-price">35 000 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-kamchatka1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/25.jpg');"></div>
+            <div class="modal-body">
+                <h2>Камчатка: Долина гейзеров</h2>
+                <div class="modal-meta">10 дней · Высокая сложность · Лето</div>
+                <div class="modal-description"><p>Вертолётная экскурсия, восхождение на Авачинский вулкан.</p></div>
+                <div class="modal-price">124 500 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-kamchatka2" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/26.jpg');"></div>
+            <div class="modal-body">
+                <h2>Камчатка: Ключевская сопка</h2>
+                <div class="modal-meta">12 дней · Высокая сложность · Лето</div>
+                <div class="modal-description"><p>Восхождение на самый высокий вулкан Евразии.</p></div>
+                <div class="modal-price">156 000 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-kamchatka3" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/27.jpg');"></div>
+            <div class="modal-body">
+                <h2>Камчатка: Бухта Русская</h2>
+                <div class="modal-meta">8 дней · Средняя сложность · Лето</div>
+                <div class="modal-description"><p>Морская экспедиция, наблюдение за китами.</p></div>
+                <div class="modal-price">98 000 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-ural1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/28.jpg');"></div>
+            <div class="modal-body">
+                <h2>Урал: плато Маньпупунёр</h2>
+                <div class="modal-meta">7 дней · Средняя сложность · Лето</div>
+                <div class="modal-description"><p>Треккинг к столбам выветривания — одному из семи чудес России.</p></div>
+                <div class="modal-price">67 300 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-ural2" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/29.jpg');"></div>
+            <div class="modal-body">
+                <h2>Урал: Озеро Таватуй</h2>
+                <div class="modal-meta">4 дня · Лёгкая сложность · Лето</div>
+                <div class="modal-description"><p>Отдых на озере, сплавы, рыбалка, баня.</p></div>
+                <div class="modal-price">24 000 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-karelia1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/30.jpg');"></div>
+            <div class="modal-body">
+                <h2>Карелия: Лабиринты тайги</h2>
+                <div class="modal-meta">6 дней · Лёгкая сложность · Лето</div>
+                <div class="modal-description"><p>Сплав по реке, заброшенные деревни, северное сияние.</p></div>
+                <div class="modal-price">39 400 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-caucasus1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/31.jpg');"></div>
+            <div class="modal-body">
+                <h2>Кавказ: Восхождение на Эльбрус</h2>
+                <div class="modal-meta">9 дней · Высокая сложность · Лето</div>
+                <div class="modal-description"><p>Восхождение на высочайшую вершину Европы — Эльбрус (5642 м).</p></div>
+                <div class="modal-price">89 500 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-baikal1" class="modal">
+        <div class="modal-content">
+            <div class="modal-close">&times;</div>
+            <div class="modal-img" style="background-image: url('images/32.jpg');"></div>
+            <div class="modal-body">
+                <h2>Байкал: Лёд и ветер</h2>
+                <div class="modal-meta">5 дней · Лёгкая сложность · Зима</div>
+                <div class="modal-description"><p>Ледовые прогулки, ледяные гроты, горячие источники.</p></div>
+                <div class="modal-price">45 500 ₽</div>
+                <div class="modal-buttons"><a href="contacts.html" class="btn btn-primary">Забронировать</a><button class="btn btn-outline modal-close-btn">Закрыть</button></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ========== ФИЛЬТРАЦИЯ ТУРОВ ==========
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const directionCards = document.querySelectorAll('.direction-card');
+        const tourCards = document.querySelectorAll('.tour-card');
+
+        function filterTours(filterValue) {
+            tourCards.forEach(card => {
+                if (filterValue === 'all') {
+                    card.style.display = 'block';
+                } else {
+                    const cardDirection = card.getAttribute('data-direction');
+                    if (cardDirection === filterValue) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                }
+            });
+        }
+
+        // Фильтрация по кнопкам
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filterValue = btn.getAttribute('data-filter');
+                filterTours(filterValue);
+            });
+        });
+
+        // Фильтрация по карточкам направлений
+        directionCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const filterValue = card.getAttribute('data-filter');
+                filterBtns.forEach(btn => {
+                    if (btn.getAttribute('data-filter') === filterValue) {
+                        btn.classList.add('active');
+                    } else {
+                        btn.classList.remove('active');
+                    }
+                });
+                filterTours(filterValue);
+                document.getElementById('tours').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // ========== МОДАЛЬНЫЕ ОКНА ==========
+        const modals = document.querySelectorAll('.modal');
+        const modalTriggers = document.querySelectorAll('.open-modal');
+        
+        function openModal(modal) {
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        modalTriggers.forEach(trigger => {
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                const modalId = trigger.getAttribute('data-modal');
+                const modal = document.getElementById(modalId);
+                if (modal) openModal(modal);
+            });
+        });
+        
+        document.querySelectorAll('.modal-close, .modal-close-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const modal = btn.closest('.modal');
+                if (modal) closeModal(modal);
+            });
+        });
+        
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeModal(modal);
+            });
+        });
+        
+        // Мобильное меню
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('show');
+            });
+        }
+    </script>
+</body>
+</html>
